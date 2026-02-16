@@ -1,0 +1,32 @@
+{
+  "name": "cm-app-mailer",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'No build step required for JavaScript project'",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CM-Group-Corporation/cm-app-mailer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CM-Group-Corporation/cm-app-mailer/issues"
+  },
+  "homepage": "https://github.com/CM-Group-Corporation/cm-app-mailer#readme",
+  "description": "",
+  "dependencies": {
+    "@azure/data-tables": "^13.3.1",
+    "@azure/storage-blob": "^12.27.0",
+    "cors": "^2.8.5",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "nodemailer": "^7.0.3"
+  }
+}
